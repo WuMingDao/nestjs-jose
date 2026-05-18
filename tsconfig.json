@@ -20,6 +20,14 @@
     "forceConsistentCasingInFileNames": true,
     "noImplicitAny": false,
     "strictBindCallApply": false,
-    "noFallthroughCasesInSwitch": false
+    "noFallthroughCasesInSwitch": false,
+    "paths": {
+      "@wumingdao/nestjs-jose": [
+        "libs/nestjs-jose/src"
+      ],
+      "@wumingdao/nestjs-jose/*": [
+        "libs/nestjs-jose/src/*"
+      ]
+    }
   }
 }

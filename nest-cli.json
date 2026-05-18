@@ -3,6 +3,18 @@
   "collection": "@nestjs/schematics",
   "sourceRoot": "src",
   "compilerOptions": {
-    "deleteOutDir": true
+    "deleteOutDir": true,
+    "webpack": true
+  },
+  "projects": {
+    "nestjs-jose": {
+      "type": "library",
+      "root": "libs/nestjs-jose",
+      "entryFile": "index",
+      "sourceRoot": "libs/nestjs-jose/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/nestjs-jose/tsconfig.lib.json"
+      }
+    }
   }
 }
